@@ -51,7 +51,7 @@ To save it back (e.g. after a runtime change):
 ConfigManager.SaveModConfig(api, "RPGDifficulty", "base", Configuration.Base, Configuration.Logger);
 ```
 
-## Server → client sync
+## Server & Client sync
 
 ```csharp
 // Server side (e.g. inside StartServerSide)
